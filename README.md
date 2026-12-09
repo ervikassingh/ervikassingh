@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./assets/whoami-header.svg" alt="About me — Backend Engineering · AI · Web3" />
+  <img src="./assets/whoami-header.svg" alt="About me — AI Engineering · Backend · Web3" />
 </p>
 <p align="center">
-  <img src="./assets/whoami-identity.svg" alt="vikas singh — Senior Backend Engineer (6+ years)" />
+  <img src="./assets/whoami-identity.svg" alt="vikas singh — AI Engineer (6+ years)" />
 </p>
 <p align="center">
   <img src="./assets/whoami-philosophy.svg" alt="Philosophy — Tesler's Theorem" />
   &nbsp;
-  <img src="./assets/whoami-focus.svg" alt="Current focus — Hedera backends, NestJS services, agent orchestration, RAG evals" />
+  <img src="./assets/whoami-focus.svg" alt="Current focus — Hedera agents, NestJS services, agent orchestration, RAG evals" />
 </p>
 <p align="center">
   <a href="mailto:mail.ervikassingh@gmail.com"><img src="./assets/pill-email.svg" alt="email" height="32" /></a>
@@ -50,10 +50,10 @@
   <img src="./assets/log-header.svg" alt="Career timeline — backend engineering experience" />
 </p>
 <p align="center">
-  <a href="https://www.hashgraph-group.com/"><img src="./assets/log-hashgraph-group.svg" alt="Web3 Backend Developer — The Hashgraph Group" /></a>
+  <a href="https://www.hashgraph-group.com/"><img src="./assets/log-hashgraph-group.svg" alt="Senior Backend Developer — The Hashgraph Group" /></a>
 </p>
 <p align="center">
-  <a href="https://appinventiv.com/"><img src="./assets/log-appinventiv.svg" alt="Software Engineer, Blockchain — Appinventiv" /></a>
+  <a href="https://appinventiv.com/"><img src="./assets/log-appinventiv.svg" alt="Software Engineer, NodeJS — Appinventiv" /></a>
 </p>
 <p align="center">
   <a href="https://www.ebizondigital.com/"><img src="./assets/log-ebizon-digital.svg" alt="Analyst Programmer — EbizON Digital" /></a>
@@ -63,9 +63,14 @@
   <img src="./assets/work-header.svg" alt="Selected work — projects and reusable building blocks" />
 </p>
 <p align="center">
-  <a href="https://github.com/ervikassingh/agent-orchestration"><img src="./assets/work-agent-orchestration.svg" alt="agent-orchestration" /></a>
+  <a href="https://github.com/ervikassingh/support-desk-agent"><img src="./assets/work-support-desk-agent.svg" alt="support-desk-agent" /></a>
   &nbsp;
+  <a href="https://github.com/ervikassingh/agent-orchestration"><img src="./assets/work-agent-orchestration.svg" alt="agent-orchestration" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/ervikassingh/custom-ai-agent"><img src="./assets/work-custom-ai-agent.svg" alt="custom-ai-agent" /></a>
+  &nbsp;
+  <a href="https://github.com/ervikassingh/local-models"><img src="./assets/work-local-models.svg" alt="local-models" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/ervikassingh/prompt-relay-landing"><img src="./assets/work-prompt-relay.svg" alt="prompt-relay" /></a>

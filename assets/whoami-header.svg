@@ -3,5 +3,5 @@
   <path d="M32 48H121" stroke="#58A6FF" stroke-width="2"/>
   <circle cx="32" cy="48" r="3" fill="#58A6FF"/>
   <text x="32" y="29" fill="#E6EDF3" font-size="18" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">About me</text>
-  <text x="848" y="29" text-anchor="end" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">Backend Engineering · AI · Web3</text>
+  <text x="848" y="29" text-anchor="end" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">AI Engineering · Backend · Web3</text>
 </svg>

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="816" height="100" viewBox="0 0 816 100" role="img" aria-label="Web3 Backend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="100" viewBox="0 0 816 100" role="img" aria-label="Senior Backend Developer">
   <rect width="816" height="100" rx="8" fill="#161B22" stroke="#30363D"/>
   <circle cx="28" cy="50" r="6" fill="#3FB950"/>
   <text x="56" y="26" fill="#8B949E" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" letter-spacing="0.4">Oct 2025–now</text>
-  <text x="56" y="50" fill="#E6EDF3" font-size="14" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">Web3 Backend Developer</text>
+  <text x="56" y="50" fill="#E6EDF3" font-size="14" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">Senior Backend Developer</text>
   <text x="798" y="50" text-anchor="end" fill="#3FB950" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">The Hashgraph Group</text>
-  <text x="56" y="72" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">Built Hedera backends and owned 2 products; scaled THA Academy to 120K+ users and shipped DynamoDB tooling</text>
-  <text x="56" y="88" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">for 200+ employees.</text>
+  <text x="56" y="72" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">Built LangGraph and MCP agents for Hedera plus a Jira QA agent; owned 2 products, THA Academy at 120K+</text>
+  <text x="56" y="88" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">users, and DynamoDB tooling for 200+ staff.</text>
 </svg>
