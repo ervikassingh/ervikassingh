@@ -78,7 +78,7 @@ def write(name: str, svg: str) -> None:
 def whoami_header() -> str:
     height = 56
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="About me">
-{section_header("About me", "Backend Engineering · AI · Web3")}
+{section_header("About me", "AI Engineering · Backend · Web3")}
 </svg>
 """
 
@@ -89,9 +89,9 @@ def whoami_identity() -> str:
   <rect width="{width}" height="{height}" rx="8" fill="{PANEL}" stroke="{STROKE}"/>
   <text x="16" y="32" font-family="{SANS}">
     <tspan fill="{CYAN}" font-size="22" font-weight="700">vikas singh</tspan>
-    <tspan fill="{MUTED}" font-size="14">  — Senior Backend Engineer (6+ years)</tspan>
+    <tspan fill="{MUTED}" font-size="14">  — AI Engineer (6+ years)</tspan>
   </text>
-  <text x="16" y="56" fill="{TEXT}" font-size="13" font-family="{SANS}">NestJS, Distributed Systems, and Agentic AI</text>
+  <text x="16" y="56" fill="{TEXT}" font-size="13" font-family="{SANS}">LLM Agents, MCP, RAG, Production Backends</text>
   <text x="16" y="76" fill="{MUTED}" font-size="12" font-family="{SANS}">Dehradun, India · open to remote · ervikassingh.com</text>
 </svg>
 """
@@ -119,7 +119,7 @@ def whoami_philosophy() -> str:
 def whoami_focus() -> str:
     width, height = card_width(2), 118
     focuses = [
-        ("hedera-backends", ACCENT),
+        ("hedera-agents", ACCENT),
         ("nestjs-services", CYAN),
         ("agent-orchestration", PURPLE),
         ("rag-evals", GOLD),
@@ -149,15 +149,15 @@ LOG_CARDS = [
     (
         "hashgraph-group",
         "Oct 2025–now",
-        "Web3 Backend Developer",
+        "Senior Backend Developer",
         "The Hashgraph Group",
-        "Built Hedera backends and owned 2 products; scaled THA Academy to 120K+ users and shipped DynamoDB tooling for 200+ employees.",
+        "Built LangGraph and MCP agents for Hedera plus a Jira QA agent; owned 2 products, THA Academy at 120K+ users, and DynamoDB tooling for 200+ staff.",
         GREEN,
     ),
     (
         "appinventiv",
         "Dec 2021–Sep 2025",
-        "Software Engineer, Blockchain",
+        "Software Engineer, NodeJS",
         "Appinventiv",
         "Built a shared multi-chain EVM indexer and Web3 platforms; Graph queries cut latency 40% across DAOs, tokenization, and Gnosis Safe.",
         CYAN,
@@ -225,11 +225,12 @@ STACK_CARDS = [
     ("web3", "web3/", "hedera · evm · the-graph · solidity · daos · defi · gnosis-safe", ACCENT),
 ]
 WORK_CARDS = [
+    ("support-desk-agent", "support-desk-agent", "LangGraph · MCP · RAG · HITL · Postgres", PURPLE),
     ("agent-orchestration", "agent-orchestration", "LangGraph · FastAPI · RAG · Chroma · React", PURPLE),
+    ("local-models", "local-models", "TRL · PEFT · LoRA · GRPO · MLX", PURPLE),
     ("custom-ai-agent", "custom-ai-agent", "NestJS · Ollama · RAG · Qdrant · PostgreSQL · Docker", CYAN),
     ("prompt-relay", "prompt-relay", "TypeScript · Chrome Extension · LLM context handoff", GOLD),
     ("nestjs-microservices-template", "nestjs-microservices-template", "NestJS · Nx · gRPC · Redis · Docker · Kubernetes", GREEN),
-    ("nestjs-monolithic-template", "nestjs-monolithic-template", "NestJS · TypeORM · JWT · Swagger · Docker", ACCENT),
 ]
 
 
