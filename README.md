@@ -77,9 +77,6 @@
   &nbsp;
   <a href="https://github.com/ervikassingh/nestjs-microservices-template"><img src="./assets/work-nestjs-microservices-template.svg" alt="nestjs-microservices-template" /></a>
 </p>
-<p align="center">
-  <a href="https://github.com/ervikassingh/nestjs-monolithic-template"><img src="./assets/work-nestjs-monolithic-template.svg" alt="nestjs-monolithic-template" /></a>
-</p>
 
 <p align="center">
   <img src="./assets/certs-header.svg" alt="Certifications — selected learning milestones" />
