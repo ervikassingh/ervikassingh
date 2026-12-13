@@ -20,7 +20,7 @@
   </defs>
   <text x="32" y="132" fill="#8B949E" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" letter-spacing="1.2">LANGUAGE BYTES (OWN REPOS)</text>
   <rect x="32" y="144" width="816" height="14" rx="7" fill="#161B22"/>
-  <g clip-path="url(#langbar)"><rect x="32.0" y="144" width="204.5" height="14" fill="#58A6FF"/><rect x="236.5" y="144" width="198.9" height="14" fill="#E0234E"/><rect x="435.4" y="144" width="159.7" height="14" fill="#D29922"/><rect x="595.1" y="144" width="141.1" height="14" fill="#3FB950"/><rect x="736.2" y="144" width="63.2" height="14" fill="#BC8CFF"/><rect x="799.4" y="144" width="29.9" height="14" fill="#F778BA"/><rect x="829.3" y="144" width="13.0" height="14" fill="#79C0FF"/><rect x="842.3" y="144" width="2.9" height="14" fill="#FFA657"/><rect x="845.2" y="144" width="1.4" height="14" fill="#58A6FF"/><rect x="846.6" y="144" width="1.2" height="14" fill="#E0234E"/><rect x="847.7" y="144" width="0.3" height="14" fill="#D29922"/></g>
+  <g clip-path="url(#langbar)"><rect x="32.0" y="144" width="204.5" height="14" fill="#58A6FF"/><rect x="236.5" y="144" width="198.4" height="14" fill="#E0234E"/><rect x="434.8" y="144" width="159.3" height="14" fill="#D29922"/><rect x="594.2" y="144" width="140.8" height="14" fill="#3FB950"/><rect x="734.9" y="144" width="63.0" height="14" fill="#BC8CFF"/><rect x="798.0" y="144" width="29.9" height="14" fill="#F778BA"/><rect x="827.8" y="144" width="14.5" height="14" fill="#79C0FF"/><rect x="842.3" y="144" width="2.9" height="14" fill="#FFA657"/><rect x="845.2" y="144" width="1.4" height="14" fill="#58A6FF"/><rect x="846.6" y="144" width="1.2" height="14" fill="#E0234E"/><rect x="847.7" y="144" width="0.3" height="14" fill="#D29922"/></g>
 
   <rect x="32.0" y="174.0" width="8" height="8" rx="2" fill="#58A6FF"/>
   <text x="46.0" y="183.0" fill="#E6EDF3" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">TypeScript 25%</text>
@@ -44,5 +44,5 @@
   <text x="250.0" y="227.0" fill="#E6EDF3" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">Dockerfile 0.1%</text>
   <rect x="440.0" y="218.0" width="8" height="8" rx="2" fill="#D29922"/>
   <text x="454.0" y="227.0" fill="#E6EDF3" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">Makefile &lt;0.1%</text>
-  <text x="32" y="268" fill="#8B949E" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">on github 7y · 357 contribs last year · generated 2026-12-06</text>
+  <text x="32" y="268" fill="#8B949E" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">on github 7y · 368 contribs last year · generated 2026-12-13</text>
 </svg>
